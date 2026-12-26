@@ -1,0 +1,27 @@
+{
+  "alias": "rent-anything-store",
+  "aliases": [
+    "rent-anything-store"
+  ],
+  "backend_port": 0,
+  "built_at": "2026-12-24T19:50:44Z",
+  "kind": "vite",
+  "last_attempt_at": "2026-12-24T19:50:44Z",
+  "last_error": "",
+  "last_ok": true,
+  "last_trigger": "turn",
+  "pm2_name": "hammad-portfolio",
+  "pm2_names": [
+    "hammad-portfolio"
+  ],
+  "proxy_prefixes": [
+    "/api"
+  ],
+  "serve_dir": "dist",
+  "source_mtime": 1798141825493975389,
+  "version": 1,
+  "web_port": 53641,
+  "web_ports": [
+    53641
+  ]
+}
